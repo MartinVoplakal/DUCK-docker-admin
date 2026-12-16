@@ -15,8 +15,8 @@ This is an administration system for web applications. The system allows custome
 - Possibility to limit hardware resources for each container (CPU, RAM, SWAP, disk)
 
 ## Full documentation
-[EN - Documentation \(Graduation thesis\).pdf](https://github.com/gyarab/2023-4e-voplakal-DockerAdmin/blob/dbb3ebfd64d36850e93583b4a7a7549cd4c08c77/Documentation%20en.pdf)    
-[CS - Dokumentace \(Maturitní práce\).pdf](https://github.com/gyarab/2023-4e-voplakal-DockerAdmin/blob/dbb3ebfd64d36850e93583b4a7a7549cd4c08c77/Dokumentace.pdf)
+[EN - Documentation \(Graduation thesis\).pdf](https://github.com/MartinVoplakal/DUCK-docker-admin/blob/3704f4a4b8f89eb5d03859bb57bd0c3e6554c297/Documentation%20en.pdf)    
+[CS - Dokumentace \(Maturitní práce\).pdf](https://github.com/MartinVoplakal/DUCK-docker-admin/blob/3704f4a4b8f89eb5d03859bb57bd0c3e6554c297/Dokumentace.pdf)
 
 ## Quick Start
 
